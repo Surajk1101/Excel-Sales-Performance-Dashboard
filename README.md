@@ -8,7 +8,8 @@ This project features a dynamic and interactive Sales Performance Dashboard buil
 ---
 
 ## 📷 Dashboard Preview
-![Vrinda Store Dashboard](image_ae7846.png)
+![Vrinda Store Dashboard](![Uploading Vrinda Store Data Analysis.PNG…]()
+)
 
 ---
 
